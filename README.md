@@ -7,7 +7,7 @@ This repo is here to share Cowork skills that I've created and that I think can 
 | Skill | What it does |
 |---|---|
 | [Find available time slots](skills/find-available-time-slots/) | Lists the time slots when everyone on a list of people is free in Outlook, across time zones and lunch hours. |
-
+| [CRM pipeline vs. email & calendar](skills/crm-pipeline-vs-email-calendar/) | Compares your Dynamics 365 leads and opportunities with your email and calendar, and emails you a weekly report of deals missing in CRM, unrealistic close dates and clients you haven't been in touch with. Includes a built-in setup guide. |
 ## How the repo is organised
 
 Each skill has its own folder with a README (what it does, screenshot, setup) and the skill file itself:
